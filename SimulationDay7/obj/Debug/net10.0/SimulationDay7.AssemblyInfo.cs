@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimulationDay7")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dc8938be43784ecee224ce966a4936bff5989610")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimulationDay7")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimulationDay7")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

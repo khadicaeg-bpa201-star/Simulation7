@@ -1,3 +1,37 @@
-﻿
+﻿@using SimulationDay7.Areas.Admin.Models
 
+@model CreateVm
 
+<div class="col-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Create elements</h4>
+            
+            <form class="forms-sample"method="post" enctype="multipart/form-data">
+                <div class="form-group">
+                    <label asp-for="Photo">Image</label>
+                    <input asp-for="Photo" class="form-control" accept="image/*">
+                    <span asp-validation-for="Photo"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Name">Name</label>
+                    <input asp-for="Name" class="form-control" placeholder="Enter Name">
+                    <span asp-validation-for="Name"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Job">Job</label>
+                    <input asp-for="Job" class="form-control" placeholder="Enter Job">
+                    <span asp-validation-for="Job"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Description">Description</label>
+                    <input asp-for="Description" class="form-control" placeholder="Enter Description">
+                    <span asp-validation-for="Description"></span>
+                </div>
+               
+                <button type="submit" class="btn btn-primary me-2" asp-action="Create">Submit</button>
+                <button class="btn btn-light">Cancel</button>
+            </form>
+        </div>
+    </div>
+</div>

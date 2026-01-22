@@ -9,7 +9,7 @@
     <div class="card">
         <div class="card-body">
             <h4 class="card-title">Team Table</h4>
-                <a class="btn btn-danger" asp-action="Create">Create</a>
+                <a class="btn btn-primary"  asp-action="Create">Create</a>
             <div class="table-responsive">
                 <table class="table table-striped">
                     <thead>
@@ -49,9 +49,9 @@
                                         @team.Job
                                     </td>
                                     <td>
-                                        <a class="btn btn-danger" asp-action="Delete">Delete</a>
-                                        <a class="btn btn-danger" asp-action="Update">Update</a>
-                                        <a class="btn btn-danger" asp-action="Detail">Detail</a>
+                                        <a class="btn btn-danger" asp-action="Delete" asp-route-id="@team.Id">Delete</a>
+                                        <a class="btn btn-danger" asp-action="Update" asp-route-id="@team.Id">Update</a>
+                                        <a class="btn btn-danger" asp-action="Detail" asp-route-id="@team.Id">Detail</a>
                                     </td>
                                   
                                 </tr>
