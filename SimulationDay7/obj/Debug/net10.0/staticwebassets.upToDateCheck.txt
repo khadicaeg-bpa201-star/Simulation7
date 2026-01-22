@@ -1,0 +1,209 @@
+wwwroot\assets\css\templatemo-style.css
+wwwroot\assets\css\font-awesome.min.css
+wwwroot\assets\css\bootstrap.min.css
+wwwroot\assets\css\animate.min.css
+wwwroot\assets\fonts\FontAwesome.otf
+wwwroot\assets\fonts\fontawesome-webfont.woff2
+wwwroot\assets\fonts\fontawesome-webfont.woff
+wwwroot\assets\fonts\fontawesome-webfont.ttf
+wwwroot\assets\fonts\fontawesome-webfont.svg
+wwwroot\assets\fonts\fontawesome-webfont.eot
+wwwroot\assets\images\team-img4.jpg
+wwwroot\assets\images\team-img3.jpg
+wwwroot\assets\images\team-img2.jpg
+wwwroot\assets\images\team-img1.jpg
+wwwroot\assets\images\portfolio-img4.jpg
+wwwroot\assets\images\portfolio-img3.jpg
+wwwroot\assets\images\portfolio-img2.jpg
+wwwroot\assets\images\portfolio-img1.jpg
+wwwroot\assets\images\home-bg.jpg
+wwwroot\assets\js\wow.min.js
+wwwroot\assets\js\typed.js
+wwwroot\assets\js\jquery.singlePageNav.min.js
+wwwroot\assets\js\jquery.js
+wwwroot\assets\js\custom.js
+wwwroot\assets\js\bootstrap.min.js
+wwwroot\admin\css\maps\style.css.map
+wwwroot\admin\css\style.css
+wwwroot\admin\fonts\Roboto\Roboto-Black.eot
+wwwroot\admin\fonts\Roboto\Roboto-Black.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Black.woff
+wwwroot\admin\fonts\Roboto\Roboto-Black.woff2
+wwwroot\admin\fonts\Roboto\Roboto-Bold.eot
+wwwroot\admin\fonts\Roboto\Roboto-Bold.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Bold.woff
+wwwroot\admin\fonts\Roboto\Roboto-Bold.woff2
+wwwroot\admin\fonts\Roboto\Roboto-Light.eot
+wwwroot\admin\fonts\Roboto\Roboto-Light.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Light.woff
+wwwroot\admin\fonts\Roboto\Roboto-Light.woff2
+wwwroot\admin\fonts\Roboto\Roboto-Medium.eot
+wwwroot\admin\fonts\Roboto\Roboto-Medium.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Medium.woff
+wwwroot\admin\fonts\Roboto\Roboto-Medium.woff2
+wwwroot\admin\fonts\Roboto\Roboto-Regular.eot
+wwwroot\admin\fonts\Roboto\Roboto-Regular.ttf
+wwwroot\admin\fonts\Roboto\Roboto-Regular.woff
+wwwroot\admin\fonts\Roboto\Roboto-Regular.woff2
+wwwroot\admin\images\auth\lockscreen-bg.jpg
+wwwroot\admin\images\auth\login-bg.jpg
+wwwroot\admin\images\auth\register-bg.jpg
+wwwroot\admin\images\faces\face1.jpg
+wwwroot\admin\images\faces\face10.jpg
+wwwroot\admin\images\faces\face11.jpg
+wwwroot\admin\images\faces\face12.jpg
+wwwroot\admin\images\faces\face13.jpg
+wwwroot\admin\images\faces\face14.jpg
+wwwroot\admin\images\faces\face15.jpg
+wwwroot\admin\images\faces\face16.jpg
+wwwroot\admin\images\faces\face17.jpg
+wwwroot\admin\images\faces\face18.jpg
+wwwroot\admin\images\faces\face19.jpg
+wwwroot\admin\images\faces\face2.jpg
+wwwroot\admin\images\faces\face20.jpg
+wwwroot\admin\images\faces\face21.jpg
+wwwroot\admin\images\faces\face22.jpg
+wwwroot\admin\images\faces\face23.jpg
+wwwroot\admin\images\faces\face24.jpg
+wwwroot\admin\images\faces\face25.jpg
+wwwroot\admin\images\faces\face26.jpg
+wwwroot\admin\images\faces\face27.jpg
+wwwroot\admin\images\faces\face3.jpg
+wwwroot\admin\images\faces\face4.jpg
+wwwroot\admin\images\faces\face5.jpg
+wwwroot\admin\images\faces\face6.jpg
+wwwroot\admin\images\faces\face7.jpg
+wwwroot\admin\images\faces\face8.jpg
+wwwroot\admin\images\faces\face9.jpg
+wwwroot\admin\images\favicon.ico
+wwwroot\admin\images\favicon.png
+wwwroot\admin\images\logo-mini.svg
+wwwroot\admin\images\logo.svg
+wwwroot\admin\js\chart.js
+wwwroot\admin\js\Chart.min.js
+wwwroot\admin\js\dashboard.js
+wwwroot\admin\js\data-table.js
+wwwroot\admin\js\dataTables.bootstrap4.js
+wwwroot\admin\js\documentation.js
+wwwroot\admin\js\file-upload.js
+wwwroot\admin\js\hoverable-collapse.js
+wwwroot\admin\js\jquery.cookie.js
+wwwroot\admin\js\jquery.dataTables.js
+wwwroot\admin\js\off-canvas.js
+wwwroot\admin\js\tabs.js
+wwwroot\admin\js\template.js
+wwwroot\admin\pages\charts\chartjs.html
+wwwroot\admin\pages\forms\basic_elements.html
+wwwroot\admin\pages\icons\mdi.html
+wwwroot\admin\pages\samples\lock-screen.html
+wwwroot\admin\pages\samples\login-2.html
+wwwroot\admin\pages\samples\login.html
+wwwroot\admin\pages\samples\register-2.html
+wwwroot\admin\pages\samples\register.html
+wwwroot\admin\pages\tables\basic-table.html
+wwwroot\admin\pages\ui-features\buttons.html
+wwwroot\admin\pages\ui-features\typography.html
+wwwroot\admin\partials\_footer.html
+wwwroot\admin\partials\_navbar.html
+wwwroot\admin\partials\_settings-panel.html
+wwwroot\admin\partials\_sidebar.html
+wwwroot\admin\scss\components\plugin-overrides\_data-tables.scss
+wwwroot\admin\scss\components\_badges.scss
+wwwroot\admin\scss\components\_bootstrap-progress.scss
+wwwroot\admin\scss\components\_buttons.scss
+wwwroot\admin\scss\components\_cards.scss
+wwwroot\admin\scss\components\_checkbox-radio.scss
+wwwroot\admin\scss\components\_dropdown.scss
+wwwroot\admin\scss\components\_forms.scss
+wwwroot\admin\scss\components\_icons.scss
+wwwroot\admin\scss\components\_lists.scss
+wwwroot\admin\scss\components\_tables.scss
+wwwroot\admin\scss\landing-screens\_auth.scss
+wwwroot\admin\scss\mixins\_animation.scss
+wwwroot\admin\scss\mixins\_badges.scss
+wwwroot\admin\scss\mixins\_blockqoute.scss
+wwwroot\admin\scss\mixins\_buttons.scss
+wwwroot\admin\scss\mixins\_cards.scss
+wwwroot\admin\scss\mixins\_misc.scss
+wwwroot\admin\scss\style.scss
+wwwroot\admin\scss\_background.scss
+wwwroot\admin\scss\_demo.scss
+wwwroot\admin\scss\_fonts.scss
+wwwroot\admin\scss\_footer.scss
+wwwroot\admin\scss\_functions.scss
+wwwroot\admin\scss\_layouts.scss
+wwwroot\admin\scss\_misc.scss
+wwwroot\admin\scss\_navbar.scss
+wwwroot\admin\scss\_reset.scss
+wwwroot\admin\scss\_sidebar.scss
+wwwroot\admin\scss\_typography.scss
+wwwroot\admin\scss\_utilities.scss
+wwwroot\admin\scss\_variables.scss
+wwwroot\admin\scss\_vertical-wrapper.scss
+wwwroot\admin\vendors\base\bootstrap.min.js.map
+wwwroot\admin\vendors\base\vendor.bundle.base.css
+wwwroot\admin\vendors\base\vendor.bundle.base.js
+wwwroot\admin\vendors\chart.js\Chart.min.js
+wwwroot\admin\vendors\datatables.net-bs4\dataTables.bootstrap4.css
+wwwroot\admin\vendors\datatables.net-bs4\dataTables.bootstrap4.js
+wwwroot\admin\vendors\datatables.net\jquery.dataTables.js
+wwwroot\admin\vendors\mdi\css\materialdesignicons.min.css
+wwwroot\admin\vendors\mdi\css\materialdesignicons.min.css.map
+wwwroot\admin\vendors\mdi\fonts\materialdesignicons-webfont.eot
+wwwroot\admin\vendors\mdi\fonts\materialdesignicons-webfont.ttf
+wwwroot\admin\vendors\mdi\fonts\materialdesignicons-webfont.woff
+wwwroot\admin\vendors\mdi\fonts\materialdesignicons-webfont.woff2
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\js\bootstrap.min.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\js\custom.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\js\jquery.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\js\jquery.singlePageNav.min.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\js\typed.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\js\wow.min.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\fonts\fontawesome-webfont.svg
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\fonts\FontAwesome.otf
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\css\animate.min.css
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\css\bootstrap.min.css
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\css\font-awesome.min.css
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\assets\css\templatemo-style.css
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\css\maps\style.css.map
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\css\style.css
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\images\favicon.ico
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\images\logo-mini.svg
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\images\logo.svg
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\chart.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\Chart.min.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\dashboard.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\data-table.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\dataTables.bootstrap4.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\documentation.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\file-upload.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\hoverable-collapse.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\jquery.cookie.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\jquery.dataTables.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\off-canvas.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\tabs.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\js\template.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\charts\chartjs.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\forms\basic_elements.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\icons\mdi.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\samples\lock-screen.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\samples\login-2.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\samples\login.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\samples\register-2.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\samples\register.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\tables\basic-table.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\ui-features\buttons.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\pages\ui-features\typography.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\partials\_footer.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\partials\_navbar.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\partials\_settings-panel.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\partials\_sidebar.html
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\vendors\base\bootstrap.min.js.map
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\vendors\base\vendor.bundle.base.css
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\vendors\base\vendor.bundle.base.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\vendors\chart.js\Chart.min.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\vendors\datatables.net-bs4\dataTables.bootstrap4.css
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\vendors\datatables.net-bs4\dataTables.bootstrap4.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\vendors\datatables.net\jquery.dataTables.js
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\vendors\mdi\css\materialdesignicons.min.css
+C:\Users\ll novbe\Desktop\SimulationDay7\SimulationDay7\wwwroot\admin\vendors\mdi\css\materialdesignicons.min.css.map

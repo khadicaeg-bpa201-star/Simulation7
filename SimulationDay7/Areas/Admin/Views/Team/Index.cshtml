@@ -1,0 +1,67 @@
+﻿@using SimulationDay7.Models
+@model List<Teams>
+@{
+    int counter = 0;
+}
+
+<div class="row">
+<div class="col-lg-12 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Team Table</h4>
+                <a class="btn btn-danger" asp-action="Create">Create</a>
+            <div class="table-responsive">
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>
+                                No.
+                            </th>
+                            <th>
+                                 Image
+                            </th>
+                            <th>
+                                Name
+                            </th>
+                            <th>
+                                Job
+                            </th>
+                            <th>
+                                Settings
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                            @foreach(Teams team in Model)
+                            {
+                                counter++;
+                                <tr>
+                                    <td>
+                                        @counter
+                                    </td>
+                                    <td class="py-1">
+                                        <img src="../../images/faces/@team.Image" alt="image" />
+                                    </td>
+                                    <td>
+                                        @team.Name
+                                    </td>
+                                    <td>
+                                        @team.Job
+                                    </td>
+                                    <td>
+                                        <a class="btn btn-danger" asp-action="Delete">Delete</a>
+                                        <a class="btn btn-danger" asp-action="Update">Update</a>
+                                        <a class="btn btn-danger" asp-action="Detail">Detail</a>
+                                    </td>
+                                  
+                                </tr>
+                            }
+                          
+             
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+</div>

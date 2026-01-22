@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|c:\\users\\ll novbe\\desktop\\simulationday7\\simulationday7\\utilities\\extention\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|solutionrelative:simulationday7\\utilities\\extention\\validator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|c:\\users\\ll novbe\\desktop\\simulationday7\\simulationday7\\models\\teams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|solutionrelative:simulationday7\\models\\teams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|c:\\users\\ll novbe\\desktop\\simulationday7\\simulationday7\\areas\\admin\\models\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|solutionrelative:simulationday7\\areas\\admin\\models\\createvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|c:\\users\\ll novbe\\desktop\\simulationday7\\simulationday7\\areas\\admin\\views\\team\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|solutionrelative:simulationday7\\areas\\admin\\views\\team\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|c:\\users\\ll novbe\\desktop\\simulationday7\\simulationday7\\areas\\admin\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6493E87-B751-7EA4-CC3E-4D6E4712A657}|SimulationDay7\\SimulationDay7.csproj|solutionrelative:simulationday7\\areas\\admin\\controllers\\teamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 328,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Utilities\\Extention\\Validator.cs",
+              "RelativeDocumentMoniker": "SimulationDay7\\Utilities\\Extention\\Validator.cs",
+              "ToolTip": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Utilities\\Extention\\Validator.cs",
+              "RelativeToolTip": "SimulationDay7\\Utilities\\Extention\\Validator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:20:32.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Teams.cs",
+              "DocumentMoniker": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Models\\Teams.cs",
+              "RelativeDocumentMoniker": "SimulationDay7\\Models\\Teams.cs",
+              "ToolTip": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Models\\Teams.cs",
+              "RelativeToolTip": "SimulationDay7\\Models\\Teams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:19:08.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateVm.cs",
+              "DocumentMoniker": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Areas\\Admin\\Models\\CreateVm.cs",
+              "RelativeDocumentMoniker": "SimulationDay7\\Areas\\Admin\\Models\\CreateVm.cs",
+              "ToolTip": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Areas\\Admin\\Models\\CreateVm.cs",
+              "RelativeToolTip": "SimulationDay7\\Areas\\Admin\\Models\\CreateVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:19:02.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Areas\\Admin\\Views\\Team\\Create.cshtml",
+              "RelativeDocumentMoniker": "SimulationDay7\\Areas\\Admin\\Views\\Team\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Areas\\Admin\\Views\\Team\\Create.cshtml",
+              "RelativeToolTip": "SimulationDay7\\Areas\\Admin\\Views\\Team\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T07:17:53.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TeamController.cs",
+              "DocumentMoniker": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "RelativeDocumentMoniker": "SimulationDay7\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "ToolTip": "C:\\Users\\ll novbe\\Desktop\\SimulationDay7\\SimulationDay7\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "RelativeToolTip": "SimulationDay7\\Areas\\Admin\\Controllers\\TeamController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:03:46.84Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 72,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
